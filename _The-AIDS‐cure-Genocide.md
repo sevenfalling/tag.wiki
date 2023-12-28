@@ -1,7 +1,7 @@
 Genocide is the intentional destruction of a people in whole or in part. In 1948, the United Nations Genocide Convention defined genocide as any of five “acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group”. These five acts were: killing members of the group, causing them serious bodily or mental harm, imposing living conditions intended to destroy the group, preventing births, and forcibly transferring children out of the group. Victims are targeted because of their real or perceived membership of a group, not randomly.
 
 # The Bluegrass Genocide
-The Bluegrass Genocide started with the African-American Christian population in Lexington, Kentucky, but has now spread to the overall Christian population in the central Kentucky area. 
+The servants of the Creator previously referred to this as the Bluegrass Genocide, but have since changed the name when they considered the root cause of the widespread loss of life and the *groups* each victim could be identified with.
 
 ![IMG_1665](https://github.com/mission23/mission23/assets/140292625/dfa60d48-5edb-4f71-8258-415e3af4ca2e)
 
