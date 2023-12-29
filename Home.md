@@ -18,5 +18,7 @@ When the CIA discovered the Creator's other servant, Thomas, they began the same
 
 Micah and Thomas have not officially begun their mission.
 
-* House of Worship Massacres
+# House of Worship Massacres
      - [The Massacre of Mount Calvary Baptist Church](https://github.com/CreatorsMission23/mount_calvary/wiki)
+     - The Massacre of Mount Zion Baptist Church
+     - The Massacre of the House of God
