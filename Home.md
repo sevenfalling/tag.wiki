@@ -1,3 +1,9 @@
+> [!NOTE]
+> This is an article that is being developed.
+
+> [!IMPORTANT]
+> Always [#PrayToVerify](https://github.com/sevenfalling/mission23/wiki/about-the-Creator,-His-servants,-prayer-and-religion) 
+
 # The AIDS-cure Genocide
 This repository will used to gather and distribute intelligence about the The AIDS-cure Genocide started by Gilead Sciences after learning of a abnormal routine viral load test result for a known HIV+ patient, which indicated (and was confirmed by the NIH) he could not possibly have HIV after years of being HIV+.
 
@@ -18,7 +24,16 @@ When the CIA discovered the Creator's other servant, Thomas, they began the same
 
 Micah and Thomas have not officially begun their mission.
 
-# House of Worship Massacres
-     - [The Massacre of Mount Calvary Baptist Church](https://github.com/CreatorsMission23/mount_calvary/wiki)
-     - The Massacre of Mount Zion Baptist Church
-     - The Massacre of the House of God
+# Death Toll
+## Houses of Worship Massacred
+- [The Massacre of Mount Calvary Baptist Church](https://github.com/CreatorsMission23/mount_calvary/wiki)
+- The Massacre of Mount Zion Baptist Church
+- The Massacre of The House of God (Georgetown Street, Lexington)
+- The Massacre of The House of God (Broadway, Lexington)
+- The Massacre of Lexington Bethel Baptist Church
+## Areas Impacted
+- Central Kentucky
+     - Jessamine County
+     - Fayette County
+- West Virginia
+     - Kanawaha County
